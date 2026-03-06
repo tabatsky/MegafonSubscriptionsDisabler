@@ -80,7 +80,8 @@ class MainActivity : ComponentActivity() {
                 }
             }
         }
-        minutes.intValue = sp.getInt(minutesKey, 5)
+        // интервал по умолчанию - 10 суток:
+        minutes.intValue = sp.getInt(minutesKey, 14400)
         lastTime.longValue = sp.getLong(lastTimeKey, System.currentTimeMillis())
     }
 
